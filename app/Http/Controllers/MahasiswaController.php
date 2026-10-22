@@ -14,7 +14,7 @@ class MahasiswaController extends Controller
             'nama' => 'Aini Nurfauziah',
             'prodi' => 'Sistem Informasi',
             'kampus' => 'Universitas Pamulang',
-            'email' => 'aininurfauziah@gmail.com',
+            'email' => 'aininurfauziah88@gmail.com',
             'status' => 'Aktif',
         ];
         return view('page.profile', compact('mahasiswa'));

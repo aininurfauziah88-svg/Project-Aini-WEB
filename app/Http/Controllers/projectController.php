@@ -4,24 +4,19 @@ namespace App\Http\Controllers;
 
 use App\Models\Project;
 
-use Illuminate\Http\Request;
-
-class projectController extends Controller
+class ProjectController extends Controller
 {
     //
-
-    Public function index()
+    public function index()
     {
-        $projects = Project::paginate(5);
+        $projects = Project::paginate(6);
 
         return view('page.project', compact('projects'));
     }
-    
-    Public function show($id)
+    public function show($id)
     {
-        $project = Project::findOrfail($id);
+        $project = Project::findOrFail($id);
 
         return view('page.project-detail', compact('project'));
     }
-
 }
